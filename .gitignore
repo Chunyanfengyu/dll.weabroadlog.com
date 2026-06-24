@@ -1,0 +1,16 @@
+# 服务器文件
+server.py
+start_server.bat
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.log
